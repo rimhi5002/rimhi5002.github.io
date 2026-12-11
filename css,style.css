@@ -35,7 +35,7 @@ body {
 }
 .logo:hover {
     background: #f4f2fa;
-    border: 30px, solid #a78bfa;
+    border: 1px, solid #a78bfa;
     border-radius: 3px;
 }
 .container-t ul {
