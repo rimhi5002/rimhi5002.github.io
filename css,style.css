@@ -35,8 +35,8 @@ body {
 }
 .logo:hover {
     background: #f4f2fa;
-    border: 4px, solid #a78bfa;
-    border-radius: 10px;
+    border: 30px, solid #a78bfa;
+    border-radius: 3px;
 }
 .container-t ul {
     float:right;
